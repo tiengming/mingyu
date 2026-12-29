@@ -5,9 +5,6 @@
   "compatibility_flags": ["nodejs_compat", "enable_request_signal"],
   "minify": true,
   "keep_vars": true,
-  "routes": [
-    { "pattern": "mingyu.wuhx.ccwu.cc/*", "zone_name": "wuhx.ccwu.cc" }
-  ],
   "vars": { "MINGYU_ASSET_CACHE_SCOPE": "v2-prod" },
   "define": { "__MINGYU_WORKER_ASSETS__": "true", "__MINGYU_BROWSER_ASSETS__": "false" },
   // Wrangler aliases exact specifiers: trim Zod v4 locales and unused MCP SDK Ajv validator.
