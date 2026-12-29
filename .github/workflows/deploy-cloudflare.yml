@@ -51,7 +51,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build web & Worker assets
-        run: pnpm build:web
+        run: pnpm build
 
       - name: Deploy to Cloudflare Workers
         run: pnpm exec wrangler deploy
